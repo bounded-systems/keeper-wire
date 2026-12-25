@@ -27,7 +27,7 @@ single move its `check/lattice.ts` prescribes.
 ## What's here
 
 - **`mod.ts`** — the agreement, authored once as [`@bounded-systems/verbspec`](https://github.com/bounded-systems/verbspec)
-  verbs: keeperd's 8 methods (`commit`, `push`, `import-and-push`,
+  verbs: keeperd's 9 methods (`commit`, `push`, `import-and-push`, `pr`,
   `attest-launch`, `sign`, `verify`, `status`, `getPublicKey`) with Zod
   input/output. The single source of truth both sides check against.
 - **`manifest.json`** — the dependency-free projection (`deno task gen`) trellis
